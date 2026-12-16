@@ -1,0 +1,1 @@
+const usesSharedData=false,canEditVehicles=true;function setSharedModeLabels(){} function showLocalMigration(){}
