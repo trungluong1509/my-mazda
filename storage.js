@@ -36,6 +36,7 @@ async function pqiRestore(file){
  const {data,format,config}=JSON.parse(await file.text());
  if(format!=='my-mazda-pqi-1')throw Error('Hãy chọn bản sao lưu PQI và MC.');
  validateBackup(data);if(config&&await digest(config)!=='dd47f4b6be5b5db35e632fb1452a15fa4f4be4d843cc4bb20f52c17736cebd90')throw Error('Cấu hình PQI không khớp. Hãy dùng bản sao lưu gốc.');
+ if(config&&!data.rows.length&&!Object.keys(data.notes).length){if(!confirm('Nạp cấu hình PQI riêng và giữ nguyên hồ sơ hiện có?'))return false;localStorage.setItem('mymazda.pqi.config',JSON.stringify(config));return true}
  if(!confirm('Khôi phục '+data.rows.length+' hồ sơ và '+Object.keys(data.notes).length+' thẻ MC? Dữ liệu PQI và MC hiện tại sẽ được thay thế.'))return false;
  await dbUse(true,s=>{s.rows=data.rows;s.notes=data.notes;s.order=data.order});if(config)localStorage.setItem('mymazda.pqi.config',JSON.stringify(config));return true
 }
