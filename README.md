@@ -18,3 +18,6 @@ Mỗi hồ sơ trình duyệt có dữ liệu riêng. Tránh chế độ riêng 
 Đặt các tệp ở thư mục gốc nhánh main, bật Pages từ main / (root). Các thư viện, phông chữ và giấy phép đi kèm. Mở qua HTTPS để dùng các API trình duyệt.
 
 Danh mục nghiệp vụ và bộ điền IE được nạp từ bản sao lưu riêng qua mục Sao lưu dữ liệu. Trang chưa có cấu hình hỗ trợ nhập mã thủ công và xuất JSON.
+
+## Theo dõi chung
+Mọi người xem bảng chung không cần đăng nhập. Chọn mục, chọn Xem trước để công bố và kiểm tra toàn bộ các dòng. Người có quyền ghi GitHub có thể sao chép danh sách, thay toàn bộ nội dung JSON trên GitHub rồi Commit changes. Chỉ công bố thông tin được phép chia sẻ. Các bản cập nhật hiển thị sau khi Pages triển khai. Tệp public-mc.json, public-pqi.json và public-pdi.json là ba danh sách độc lập. Không dùng tệp sao lưu cho bước này.
